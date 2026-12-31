@@ -1,0 +1,9 @@
+{
+  "name": "mindustry-pro",
+  "displayName": "Mindustry Pro",
+  "author": "Mindustry Pro",
+  "description": "Smoke test: mod loading and content registration.",
+  "version": "0.0.1",
+  "minGameVersion": "160",
+  "hidden": false
+}
